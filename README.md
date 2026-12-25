@@ -19,6 +19,24 @@
 | Install + build (this audit) | NOT RUN (no package.json) |
 | Tailwind in dependencies | no |
 
+## Technology stack
+
+
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
+
+## Architecture
+
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
+
+### Request flow
+
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
+
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
 ## Run it
 
 ```bash
@@ -40,24 +58,6 @@ Environment variable names read by the code (copy `.env.example`, fill values yo
 ## API routes
 
 None found.
-
-## Technology stack
-
-
-Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
-
-## Architecture
-
-Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
-
-### Request flow
-
-```mermaid
-flowchart LR
-  B[Browser] --> P[Next.js page] --> R[API route]
-```
-
-More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
 
 ## Known gaps
 
