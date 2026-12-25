@@ -1,41 +1,71 @@
-# eCommerce store for selling school uniforms
+# ecommerce-store-uniform
 
-It provides a rich set of functionality for user visiting the website, to add view/search/add products to their carts and finally checkout.
-<br>
-It also provides an admin panel, using which new schools, uniforms, etc can be added, and existing ones can be managed.
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
 
-### Dependencies
-To run this project you need to install these packages/dependencies in your virtual environment(preferrably) using:
-`pip install -r requirements.txt`
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
 
-### Secrets
-This project uses [Razorpay payment gateway](https://razorpay.com).
-<br>
-Make sure you add your keys and secrets in uniformhai/settings.py for payment functionalty to work.
+## At a glance
 
-### How to run:
-  - Make sure you have created & activated your virtualenvironment, and installed the dependencies <br>
-  `virtualenv venv`<br>
-  `.\venv\Scripts\activate` for Windows or `source ./venv/Scripts/activate` or Linux and macOS <br>
-  `pip install -r requirements.txt` <br><br>
-  - Make migrations, and migrate <br>
-  `python manage.py makemigrations` <br><br>
-  - Migrate changes <br>
-  `python manage.py migrate` <br><br>
-  - Finally run server <br>
-  `python manage.py runserver`
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | NO TESTS FOUND |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
 
-### Trobleshooting
-- If you're facing problems in making migrations after make changes to models or after pulling from GitHub, delete all files in migrations folder in your app, except `__init__.py`, and then try to make migrations again. You can also try doing this and also deleting the database and then try making migrations, and migrate.
+## Technology stack
 
-### Development
-Want to contribute? Great! Fork me!
 
-### License
-MIT
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
 
-### Say Hi
-[Email: abhisheknigam1996@gmail.com](mailto://abhisheknigam1996@gmail.com)<br>
-[LinkedIn](https://www.linkedin.com/in/abhishek-nigam25)
+## Architecture
 
-*last uplated: 30 July 2018*
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
+
+### Request flow
+
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
+
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Run it
+
+```bash
+npm install
+```
+
+Default URL: NOT DOCUMENTED (no -p in scripts)
+
+## Configuration
+
+Environment variable names read by the code (copy `.env.example`, fill values yourself; never commit secrets):
+
+- `RAZORPAY_KED_ID`
+- `RAZORPAY_KEY_SECRET`
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Known gaps
+
+- No tests found.
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
